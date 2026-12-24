@@ -69,4 +69,4 @@ Software Engineer @ Daacoworks
   </a>
 </p> -->
 
-![Freely](http://localhost:3000/card/arunbabu?theme=light)
+<!-- ![Freely](http://localhost:3000/card/arunbabu?theme=light) -->
