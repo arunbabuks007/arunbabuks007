@@ -57,7 +57,7 @@ Software Engineer @ Daacoworks
 <img height="30" src="https://img.shields.io/badge/AMD-Ryzen_5_5625U-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://leetcode.com/ArunBabu007">
     <img src="https://leetcard.jacoblin.cool/Arunbabu007?theme=dark&font=Lateef" />
   </a>
@@ -67,6 +67,6 @@ Software Engineer @ Daacoworks
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=arunbabuks007&bg_color=ffcfe9&color=9e4c98&line=9e4c98&point=403d3d&area=true&hide_border=true" />
   </a>
-</p>
+</p> -->
 
 ![Freely](http://localhost:3000/card/arunbabu?theme=light)
